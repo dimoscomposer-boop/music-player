@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player</title>
+
+<style>
+body {
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.player {
+  width: 320px;
+  position: relative;
+}
+
+.cover {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.controls {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.75);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+audio {
+  width: 100%;
+  filter: invert(1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+  <img src="forest_battle.jpg" class="cover">
+  <div class="controls">
+    <audio controls>
+      <source src="forest_battle.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
+
+</body>
+</html>
